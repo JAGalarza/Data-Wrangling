@@ -1,0 +1,17 @@
+Claim_ID	Department	Category	Amount	Status
+EXP001.1	Sales	Travel	125.50	Approved
+EXP002.1	IT	Office supplies	45.00	Approved
+EXP003.2	HR	travel	180.00	Pending
+EXP004.1	Sales	Accommodation	240.00	Approved
+EXP005.1	IT	Meals	35.50	Rejected
+EXP006.2	HR	TRAVEL	95.00	Approved
+EXP007.1	Sales	Travel	NA	Approved
+EXP008.1	IT	accommodation	150.00	approved
+EXP009.1	HR	Travel	100.00	Approved
+EXP010.2	Sales	Travel	320.00	Approved
+EXP011.12	HR	Accommodation	210.00	Rejected
+EXP012.1	IT	Office supplies	145.00	Approved
+EXP013.2	Sales	Travel insurance	130.00	Approved
+EXP014.1	HR	Meals	NA	Pending
+EXP015.3	IT	TRAVEL	100.01	APPROVED
+EXP016.1	Sales	Accommodation	80.00	Approved
